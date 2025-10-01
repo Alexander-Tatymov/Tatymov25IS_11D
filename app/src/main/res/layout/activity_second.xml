@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <Button
+
+        android:layout_width="200dp"
+        android:layout_height="69dp"
+        android:layout_marginTop="200dp"
+        android:text="Нажми на меня один раз!"
+        tools:ignore="MissingConstraints" />
+
+    <Button
+
+        android:layout_width="200dp"
+        android:layout_height="69dp"
+        android:text="Нажми на меня ещё один раз!"
+        tools:ignore="MissingConstraints" />
+
+    <Button
+
+        android:layout_width="200dp"
+        android:layout_height="69dp"
+        android:text="Нажми на меня в третий раз!"
+        tools:ignore="MissingConstraints" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
